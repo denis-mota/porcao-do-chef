@@ -1,0 +1,21 @@
+{
+    "name": "Porção do Chef - Cardápio",
+    "short_name": "Porção do Chef",
+    "description": "Cardápio digital. Hambúrgueres, salgadinhos, combos e bebidas.",
+    "start_url": "/index.html",
+    "display": "standalone",
+    "background_color": "#ffffff",
+    "theme_color": "#ff6600",
+    "icons": [
+        {
+            "src": "logo.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "logo.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ]
+}
